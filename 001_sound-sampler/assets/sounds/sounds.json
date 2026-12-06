@@ -1,5 +1,29 @@
 [
   {
+    "id": "default-137",
+    "file": "プロフェッショナル仕事の流儀.wav",
+    "name": "プロフェッショナル仕事",
+    "category": "演出",
+    "color": "#3b82f6",
+    "loop": false
+  },
+  {
+    "id": "default-138",
+    "file": "名言キラキラ音.wav",
+    "name": "名言キラキラ音",
+    "category": "演出",
+    "color": "#3b82f6",
+    "loop": false
+  },
+  {
+    "id": "default-139",
+    "file": "なんでも鑑定団.wav",
+    "name": "なんでも鑑定団",
+    "category": "演出",
+    "color": "#3b82f6",
+    "loop": false
+  },
+  {
     "id": "default-101",
     "file": "Xファイルのテーマ.wav",
     "name": "Xファイルのテーマ",
