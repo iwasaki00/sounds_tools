@@ -2,9 +2,17 @@
 
 iPhone Safari / Chromeで使える、Web Audio APIベースの効果音サンプラーです。GitHub Pagesでそのまま公開できます。
 
+## 開発完了
+
+2026年12月8日、Sound Manager v1.4.0を正式な開発完了版とし、プロジェクトは必要に応じた保守へ移行しました。自動検証は報告済みの範囲でPASS、実機品質確認はCONDITIONALです。[開発完了記録](開発完了記録.md)
+
+Webサンプラーには独立したアプリ版番号の表記がありません。ローカルの `index.html` と公開ページで、`main.js?v=20260921-1`、`rhythm.js?v=20260719-1` を確認しました。ローカルの既定音源はWAV 38件です。
+
 ## 起動方法
 
-リポジトリのルートを静的HTTPサーバーで配信し、`sounds_tools/001_sound-sampler/` を開きます。ファイルを直接開くと`fetch`が制限されるため、HTTP経由で確認してください。
+iPhoneではSafariで公開ページを開き、「サンプラー開始」を押してパッドをタップします。「全停止」で再生中の音をまとめて止められます。「編集」でパッドを調整し、「リズム」でバックリズムを開始できます。[Webサンプラーを開く](https://iwasaki00.github.io/sounds_tools/001_sound-sampler/)
+
+PCでローカル版を確認する場合は、`001_sound-sampler` の親にあるリポジトリルートで静的HTTPサーバーを起動し、`http://localhost:8000/001_sound-sampler/` を開きます。音源一覧の取得にはHTTP経由での起動が必要です。
 
 ```powershell
 py -3 -m http.server 8000
@@ -13,6 +21,8 @@ py -3 -m http.server 8000
 GitHub Pagesではリポジトリの`main`ブランチ、`/ (root)`を公開元に指定します。
 
 ## デフォルト効果音の追加
+
+Windowsのローカル環境にSound Managerがある場合は、`artifacts/SoundManager/起動.cmd` を開き、「音源追加」から登録して「保存」で確定できます。
 
 1. 音声ファイルを`assets/sounds/`へ配置します。
 2. `assets/sounds/sounds.json`へ項目を追加します。
